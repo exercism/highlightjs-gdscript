@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   publish:
-    uses: exercism/github-actions/.github/workflows/npm-publish.yml@24eaffc2219bda03ef96c9953daa56975a1cc353
+    uses: exercism/github-actions/.github/workflows/npm-publish.yml@main
